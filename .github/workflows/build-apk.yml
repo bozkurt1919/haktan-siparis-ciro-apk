@@ -21,8 +21,12 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Android projesini ZIP'ten cikar
+      - name: ZIP dosyasini ac
         run: unzip -q HAKTAN_SIPARIS_CIRO_APK_KAYNAK.zip
+
+      - name: XML hatasini duzelt
+        run: |
+          sed -i 's/Sipariş & Ciro Takip/Sipariş \&amp; Ciro Takip/' HAKTAN_SIPARIS_CIRO_APK_KAYNAK/app/src/main/AndroidManifest.xml
 
       - name: APK olustur
         working-directory: HAKTAN_SIPARIS_CIRO_APK_KAYNAK
