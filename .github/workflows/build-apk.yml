@@ -22,7 +22,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q HAKTAN_SIPARIS_CIRO_APK_KAYNAK.zip
+        run: unzip -q HAKTAN_APK_MACRODROID_ENTEGRE.zip
 
       - name: XML hatasini duzelt
         run: |
